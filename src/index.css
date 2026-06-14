@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #3b82f6; /* Tailwind Blue 500 */
+}
+
+@layer base {
+  body {
+    @apply bg-slate-900 text-slate-100 antialiased font-sans flex items-center justify-center min-h-screen m-0;
+  }
+}
